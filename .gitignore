@@ -1,0 +1,16 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Dados (microdados não são versionados)
+data/*
+!data/.gitkeep
+
+# Resultados gerados
+output/*
+!output/.gitkeep
+
+# Excel temporário
+~$*.xlsx

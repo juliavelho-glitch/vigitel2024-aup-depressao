@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Se você usar este código, cite-o conforme abaixo."
+title: "Código de análise: consumo de alimentos ultraprocessados e depressão autorreferida em mulheres brasileiras (Vigitel 2024)"
+type: software
+version: "1.0.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/USUARIO/vigitel2024-aup-depressao"
+abstract: >-
+  Scripts em R para a análise da associação entre o consumo
+  elevado de alimentos ultraprocessados e o diagnóstico médico
+  autorreferido de depressão em mulheres adultas, com dados do
+  Vigitel 2024 e regressão logística ponderada.
+keywords:
+  - Vigitel
+  - alimentos ultraprocessados
+  - depressão
+  - saúde da mulher
+  - R
+authors:
+  - family-names: "PEREIRA VELHO" "DA SILVA CASTELIANO"
+    given-names: "JÚLIA" "LÍVIA"
+    orcid: "https://orcid.org/0009-0004-4508-9982"  "https://orcid.org/0009-0004-7539-1365"
+    affiliation: "UNIVERSIDADE FEDERAL DE LAVRAS
